@@ -1,0 +1,84 @@
+ 
+<html>
+  <head>
+    <title>How are you feeling</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+    <script src="https://unpkg.com/ml5@0.4.3/dist/ml5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/webcamjs/1.0.26/webcam.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+
+  <body>
+  <div class="container">
+  
+    <center>
+    <h3>Site of just many things (it only does one thing, it calculates what emotion your face has and shows the emoji for that)</h3>
+      <br><br>
+       <b style="color: yellow">Happy &#x1F642;</b>
+        <b style="color: rgb(255, 255, 179)">Happy+ &#x1F604;</b>
+        <br>
+        <b style="color: rgb(113, 172, 209)">Sad &#x1F641;</b>
+        <b style="color: rgb(70, 107, 130)">Sad+ 	&#x1F62D;</b>
+        <br>
+        <b style="color: red">Angry &#x1F620;</b>
+        <b style="color: red">Angry+ 🤬</b>
+        <br>
+        <b style="color: magenta">Surprised &#x1F62E; </b>
+        <b style="color: purple">Scared 	&#x1F628;</b>
+        <br>
+        <br>
+  
+
+      <p style="font-size: 22px;">Press button to get result </p>
+
+      	<br>
+        <!--https://www.quackit.com/character_sets/emoji/emoji_v3.0/unicode_emoji_v3.0_characters_all.cfm-->
+ 
+        <br>
+       
+      <!--col-md-4 col-sm-12  col-xs-12-->
+      <div class="">
+	      <label>Webcam </label>
+        <div id="camera"></div>
+        <br><br>
+        <button onclick="takeSnapshot()" class="btn btn-warning">Take photo </button>
+      </div>
+ 
+
+       <div class="">
+        <label> Prediction A: </label>
+        <p class="emotionName" id="emotionName1">N/A</p> 
+        <p class="emoji" id="emojiSymbol1">😐</p> 
+        <br>
+        <label> Prediction B: </label>
+        <p class="emotionName" id="emotionName2">N/A</p> 
+        <p class="emoji" id="emojiSymbol2">😐</p> 
+      </div>
+      
+
+
+      <div class="">
+        <label>Snapshot   <label>
+           <br>
+           <br>
+      <button onclick="check()" class="btn btn-success"> Detect mood </button>    
+      <br> <br>
+          <div id="result"> </div>  
+      <br>
+          </div>
+ 
+    </center>
+
+  </div>
+
+<script src="main.js"></script>
+
+  </body>
+</html>
+
+ 
